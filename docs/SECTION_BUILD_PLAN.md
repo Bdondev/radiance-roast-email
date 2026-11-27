@@ -8,7 +8,7 @@ Target widths: 320px, 390px, 600px, 1440px browser screenshots
 |---|---|---|---|---|
 | 01 | Header + hero | Reference screenshot and supplied logo/truck assets | `src/sections/hero.mjml` | Built — Playwright QA passed |
 | 02 | Order summary | Reference screenshot; product/order data is portfolio-observed | `src/sections/order-summary.mjml` | Built — Playwright QA passed |
-| 03 | FAQ prompt | Reference screenshot; final links need confirmation | Live MJML text and links | Not started |
+| 03 | FAQ prompt | Reference screenshot; portfolio links use brandelaleu.com | `src/sections/faq.mjml` | Built — Playwright QA passed |
 | 04 | Footer | Reference screenshot and supplied social assets | Reusable footer partial | Not started |
 
 ## Section gate

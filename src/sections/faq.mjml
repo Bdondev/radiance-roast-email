@@ -1,0 +1,6 @@
+<mj-section css-class="email-shell" background-color="#ffffff" padding="42px 48px 38px">
+  <mj-column>
+    <mj-text align="center" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="23px" line-height="1.08" font-weight="900" text-transform="uppercase" padding="0 0 16px">Have questions?<br />We have the answer.</mj-text>
+    <mj-text align="center" color="#333333" font-size="13px" line-height="1.45" padding="0">Try the <a href="https://brandelaleu.com/" style="color:#d86a35;text-decoration:underline;">Shipping FAQ</a> or <a href="https://brandelaleu.com/" style="color:#d86a35;text-decoration:underline;">talk with a human</a>.</mj-text>
+  </mj-column>
+</mj-section>

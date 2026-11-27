@@ -4,6 +4,7 @@
     <mj-wrapper css-class="email-shell" background-color="#ffffff" padding="0">
       <mj-include path="sections/hero.mjml" />
       <mj-include path="sections/order-summary.mjml" />
+      <mj-include path="sections/faq.mjml" />
     </mj-wrapper>
   </mj-body>
 </mjml>
