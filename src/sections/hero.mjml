@@ -1,0 +1,23 @@
+<mj-section css-class="email-shell" background-color="#ffffff" padding="0 48px 34px">
+  <mj-column background-color="#f8f1f1" border-radius="0 0 14px 14px" padding="18px 24px 16px">
+    <mj-image src="assets/source/logo-big-slogan.png" width="230px" height="106px" alt="Radiance Roast Coffee &amp; Co." padding="0" />
+  </mj-column>
+</mj-section>
+<mj-section css-class="email-shell" background-color="#ffffff" padding="0 48px 24px">
+  <mj-column><mj-text css-class="hero-title" align="center" font-size="26px" line-height="1.05" font-weight="800" letter-spacing="-0.5px" text-transform="uppercase" padding="0">Your order is on the<br />way.</mj-text></mj-column>
+</mj-section>
+<mj-section css-class="email-shell mobile-pad" background-color="#ffffff" padding="0 48px 39px">
+  <mj-column>
+    <mj-text css-class="progress-labels" align="center" padding="0" font-size="13px" line-height="1.2">
+      <span style="color:#111111;font-weight:700;">Confirmed</span>
+      <span style="color:#111111;">&nbsp;&nbsp;—&nbsp;&nbsp;</span>
+      <span style="color:#111111;font-weight:700;">Shipped</span>
+      <span style="color:#d8d8d8;">&nbsp;&nbsp;—&nbsp;&nbsp;</span>
+      <span style="color:#d8d8d8;">Delivered</span>
+    </mj-text>
+  </mj-column>
+</mj-section>
+<mj-section css-class="email-shell" background-color="#ffffff" padding="0 0 28px"><mj-column><mj-image src="assets/source/order-shipped.png" width="78px" height="78px" alt="" padding="0" /></mj-column></mj-section>
+<mj-section css-class="email-shell" background-color="#ffffff" padding="0 0 29px"><mj-column><mj-button href="https://brandelaleu.com/" padding="0">TRACK MY ORDER</mj-button></mj-column></mj-section>
+<mj-section css-class="email-shell mobile-pad" background-color="#ffffff" padding="0 48px 16px"><mj-column><mj-text css-class="hero-subtitle" align="center" color="#f65b00" font-size="21px" line-height="1.05" font-weight="800" letter-spacing="-0.2px" text-transform="uppercase" padding="0">Get ready to sip,<br />savor, and glow!</mj-text></mj-column></mj-section>
+<mj-section css-class="email-shell mobile-pad" background-color="#ffffff" padding="0 48px 46px"><mj-column><mj-text css-class="hero-copy" align="center" color="#333333" font-size="14px" line-height="1.45" padding="0">Expected to arrive by <strong>15th March</strong>, your brew is making its<br class="desktop-break" /> journey to you.</mj-text></mj-column></mj-section>

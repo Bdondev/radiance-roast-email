@@ -1,4 +1,4 @@
 asset,role,source dimensions,display width,alt,status
-assets/logo-big-slogan.png,logo,1920x883,230px,Radiance Roast Coffee & Co.,provided
-assets/order-shipped.png,decorative shipment icon,219x219,78px,,provided
-assets/design-reference/8871_large.jpeg,design reference,640x1529,n/a,n/a,reference only
+assets/source/logo-big-slogan.png,logo,1920x883,230px,Radiance Roast Coffee & Co.,provided
+assets/source/order-shipped.png,decorative shipment icon,219x219,78px,,provided
+assets/source/design-reference/8871_large.jpeg,design reference,640x1529,n/a,n/a,reference only

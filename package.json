@@ -1,12 +1,18 @@
 {
   "name": "radiance-roast-email",
   "private": true,
-  "description": "Radiance Roast transactional email templates",
+  "description": "Portfolio-quality Radiance Roast email recreation",
   "scripts": {
-    "build": "mjml src/email.mjml -o dist/email.html --config.minify=false",
-    "validate": "node scripts/validate-email.mjs dist/email.html"
+    "validate": "mjml --validate src/email.mjml",
+    "build": "mkdir -p dist && mjml src/email.mjml -o dist/email.html && node scripts/build-preview.mjs",
+    "preview": "node scripts/preview-email.mjs",
+    "visual-qa": "npm run build && node tests/visual-qa.mjs dist/email.html tests/screenshots",
+    "visual:qa": "npm run visual-qa",
+    "section-qa": "npm run validate && npm run visual-qa",
+    "test": "npm run validate && npm run visual-qa"
   },
   "devDependencies": {
-    "mjml": "^4.15.3"
+    "mjml": "^4.15.3",
+    "playwright": "^1.65.1"
   }
 }
