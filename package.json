@@ -1,0 +1,12 @@
+{
+  "name": "radiance-roast-email",
+  "private": true,
+  "description": "Radiance Roast transactional email templates",
+  "scripts": {
+    "build": "mjml src/email.mjml -o dist/email.html --config.minify=false",
+    "validate": "node scripts/validate-email.mjs dist/email.html"
+  },
+  "devDependencies": {
+    "mjml": "^4.15.3"
+  }
+}
