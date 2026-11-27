@@ -1,19 +1,19 @@
-<mj-section css-class="email-shell" background-color="#ffffff" padding="0 48px 34px">
-  <mj-column background-color="#f8f1f1" border-radius="0 0 14px 14px" padding="18px 24px 16px">
+<mj-section css-class="email-shell" background-color="#ffffff" padding="0 0 34px">
+  <mj-column background-color="#f8f1f1" border-radius="0 0 14px 14px" padding="18px 48px 16px">
     <mj-image src="assets/source/logo-big-slogan.png" width="230px" height="106px" alt="Radiance Roast Coffee &amp; Co." padding="0" />
   </mj-column>
 </mj-section>
 <mj-section css-class="email-shell" background-color="#ffffff" padding="0 48px 24px">
-  <mj-column><mj-text css-class="hero-title" align="center" font-size="26px" line-height="1.05" font-weight="800" letter-spacing="-0.5px" text-transform="uppercase" padding="0">Your order is on the<br />way.</mj-text></mj-column>
+  <mj-column><mj-text css-class="hero-title" align="center" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="26px" line-height="1.05" font-weight="900" letter-spacing="-0.5px" text-transform="uppercase" padding="0">Your order is on the<br />way.</mj-text></mj-column>
 </mj-section>
 <mj-section css-class="email-shell mobile-pad" background-color="#ffffff" padding="0 48px 39px">
   <mj-column>
     <mj-text css-class="progress-labels" align="center" padding="0" font-size="13px" line-height="1.2">
-      <span style="color:#111111;font-weight:700;">Confirmed</span>
-      <span style="color:#111111;">&nbsp;&nbsp;—&nbsp;&nbsp;</span>
-      <span style="color:#111111;font-weight:700;">Shipped</span>
-      <span style="color:#d8d8d8;">&nbsp;&nbsp;—&nbsp;&nbsp;</span>
-      <span style="color:#d8d8d8;">Delivered</span>
+      <span style="display:inline-block;vertical-align:bottom;height:13px;line-height:13px;color:#111111;font-weight:700;">Confirmed</span>
+      <span style="display:inline-block;vertical-align:bottom;height:13px;line-height:13px;color:#111111;">&nbsp;&nbsp;—&nbsp;&nbsp;</span>
+      <span style="display:inline-block;vertical-align:bottom;height:31px;line-height:13px;text-align:center;"><img src="assets/source/check-orange.png" width="18" height="13" alt="" style="display:block;margin:0 auto 5px;" /><span style="color:#111111;font-weight:700;">Shipped</span></span>
+      <span style="display:inline-block;vertical-align:bottom;height:13px;line-height:13px;color:#d8d8d8;">&nbsp;&nbsp;—&nbsp;&nbsp;</span>
+      <span style="display:inline-block;vertical-align:bottom;height:13px;line-height:13px;color:#d8d8d8;">Delivered</span>
     </mj-text>
   </mj-column>
 </mj-section>
