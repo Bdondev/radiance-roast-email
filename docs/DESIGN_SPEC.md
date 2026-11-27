@@ -2,6 +2,8 @@
 
 Status: NEEDS QA
 
+The shared visual rules for this section are documented in [`DESIGN_SYSTEM.md`](./DESIGN_SYSTEM.md).
+
 ## Evidence
 
 - **Provided:** `assets/design-reference/8871_large.jpeg`
