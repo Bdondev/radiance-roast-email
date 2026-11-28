@@ -20,4 +20,4 @@ Reference: `assets/source/design-reference/8871_large.jpeg`
 ## Notes
 
 - The shipping indicator uses a compact live-text row on mobile-safe widths rather than fragile table overlap.
-- The CTA points to `https://brandelaleu.com/` for the portfolio showcase.
+- The CTA uses `#` as a non-navigating portfolio placeholder.

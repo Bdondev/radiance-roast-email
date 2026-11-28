@@ -1,0 +1,37 @@
+<mj-section css-class="email-shell" background-color="#000000" border-radius="14px 14px 0 0" padding="38px 48px 22px">
+  <mj-group>
+    <mj-column width="75%" vertical-align="middle" padding="0">
+      <mj-text css-class="footer-brand" color="#ffffff" font-size="10px" line-height="1.2" letter-spacing="3px" font-weight="700" padding="0">FUEL FOR YOUR INNER GLOW</mj-text>
+    </mj-column>
+    <mj-column width="25%" vertical-align="middle" padding="0">
+      <mj-table padding="0" align="right">
+        <tr>
+          <td align="right" style="padding-left:8px;"><a href="#" aria-label="Radiance Roast on Facebook"><img src="assets/source/facebook@2x.png" width="16" height="16" alt="Facebook" style="display:block;" /></a></td>
+          <td align="right" style="padding-left:8px;"><a href="#" aria-label="Radiance Roast on X"><img src="assets/source/twitter@2x.png" width="16" height="16" alt="X" style="display:block;" /></a></td>
+          <td align="right" style="padding-left:8px;"><a href="#" aria-label="Radiance Roast on Instagram"><img src="assets/source/instagram@2x.png" width="16" height="16" alt="Instagram" style="display:block;" /></a></td>
+        </tr>
+      </mj-table>
+    </mj-column>
+  </mj-group>
+</mj-section>
+
+<mj-section css-class="email-shell" background-color="#000000" padding="0 48px 20px">
+  <mj-column>
+    <mj-divider border-color="#3d3d3d" border-width="1px" padding="0 0 20px" />
+    <mj-text color="#ffffff" font-size="13px" line-height="1.4" padding="0">Have a question? We love curiosity. <a href="#" style="color:#ffffff;text-decoration:underline;">Email us.</a></mj-text>
+  </mj-column>
+</mj-section>
+
+<mj-section css-class="email-shell" background-color="#000000" border-radius="0 0 14px 14px" padding="0 48px 30px">
+  <mj-column>
+    <mj-divider border-color="#3d3d3d" border-width="1px" padding="0 0 16px" />
+    <mj-text color="#ffffff" font-size="11px" line-height="1.4" padding="0 0 12px">How much do you want to hear from us?</mj-text>
+    <mj-table padding="0" font-size="9px" line-height="1.3">
+      <tr>
+        <td width="33%" align="left" style="white-space:nowrap;"><a href="#" style="color:#ffffff;text-decoration:underline;">Give me everything!</a></td>
+        <td width="34%" align="center" style="white-space:nowrap;"><a href="#" style="color:#ffffff;text-decoration:underline;">Just the essentials</a></td>
+        <td width="33%" align="right" style="white-space:nowrap;"><a href="#" style="color:#ffffff;text-decoration:underline;">Unsubscribe</a></td>
+      </tr>
+    </mj-table>
+  </mj-column>
+</mj-section>

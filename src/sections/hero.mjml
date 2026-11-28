@@ -18,6 +18,6 @@
   </mj-column>
 </mj-section>
 <mj-section css-class="email-shell" background-color="#ffffff" padding="0 0 28px"><mj-column><mj-image src="assets/source/order-shipped.png" width="78px" height="78px" alt="" padding="0" /></mj-column></mj-section>
-<mj-section css-class="email-shell" background-color="#ffffff" padding="0 0 29px"><mj-column><mj-button href="https://brandelaleu.com/" padding="0">TRACK MY ORDER</mj-button></mj-column></mj-section>
+<mj-section css-class="email-shell" background-color="#ffffff" padding="0 0 29px"><mj-column><mj-button href="#" padding="0">TRACK MY ORDER</mj-button></mj-column></mj-section>
 <mj-section css-class="email-shell mobile-pad" background-color="#ffffff" padding="0 48px 16px"><mj-column><mj-text css-class="hero-subtitle" align="center" color="#f65b00" font-size="21px" line-height="1.05" font-weight="800" letter-spacing="-0.2px" text-transform="uppercase" padding="0">Get ready to sip,<br />savor, and glow!</mj-text></mj-column></mj-section>
 <mj-section css-class="email-shell mobile-pad" background-color="#ffffff" padding="0 48px 46px"><mj-column><mj-text css-class="hero-copy" align="center" color="#333333" font-size="14px" line-height="1.45" padding="0">Expected to arrive by <strong>15th March</strong>, your brew is making its<br class="desktop-break" /> journey to you.</mj-text></mj-column></mj-section>

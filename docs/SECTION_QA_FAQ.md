@@ -12,4 +12,4 @@ Reference: `assets/source/design-reference/8871_large.jpeg`
 
 ## Notes
 
-- The two links use `https://brandelaleu.com/` for the portfolio showcase. They are not production FAQ or support destinations.
+- The two links use `#` as non-navigating portfolio placeholders.
