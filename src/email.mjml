@@ -5,6 +5,7 @@
       <mj-include path="sections/hero.mjml" />
       <mj-include path="sections/order-summary.mjml" />
       <mj-include path="sections/faq.mjml" />
+      <mj-include path="sections/footer.mjml" />
     </mj-wrapper>
   </mj-body>
 </mjml>
